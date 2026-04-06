@@ -1,0 +1,14 @@
+{
+    "require": {
+        "symfony/webapp-meta": "^1.0",
+        "symfonycasts/reset-password-bundle": "*",
+        "symfony/security-bundle": "*",
+        "symfony/orm-pack": "*",
+        "symfony/twig-bundle": "*",
+        "symfony/form": "*",
+        "symfony/validator": "*"
+    },
+    "require-dev": {
+        "symfony/maker-bundle": "*"
+    }
+}
